@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Lato", sans-serif;
+}
+
+/* Navigation Bar */
+
+.nav-bar {
+    background-color: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    height: 55px;
+    cursor: pointer;
+    
+}
+
+.nav-bar img {
+    height: 50px;
+}
+
+.nav-left {
+    width: 300px;
+    display: flex;
+    justify-content: space-around;
+    color: #ffffff;
+}
+
+.nav-left a {
+    text-decoration: none;
+    color: #000000;
+}
+
+.nav-center {
+    flex-grow: 1;
+}
+
+.nav-right {
+    width: 300px;
+    display: flex;
+    justify-content: space-around;
+    color: #ffffff;
+}
+
+.nav-right a {
+    text-decoration: none;
+    color: #000000;
+}
+
+/* hero */
+
+.hero {
+    background-image: url(./Images/hero.jpg);
+    height: 600px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.hero-content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    flex-wrap: wrap;
+}
+
+.hero-btn {
+    padding: 10px 35px;
+}
+
+/* Small Div */
+
+.small-div {
+    height: 70px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30 0 20 0;
+}
+
+.small-div-h2 {
+    font-size: 1.5em;
+    font-weight: bold;
+    display: block;
+}
